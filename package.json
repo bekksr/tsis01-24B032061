@@ -1,0 +1,9 @@
+{
+  "name": "bekarys-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Bekarys — personal portfolio (static site)",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}
