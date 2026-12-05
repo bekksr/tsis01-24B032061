@@ -14,9 +14,9 @@ I then used Claude to help investigate the problem and continued making correcti
 
 During testing, I checked the website's navigation, language switching, responsiveness and contact form. I also tested keyboard navigation using the Tab key to make sure that interactive elements could be accessed without a mouse.
 
-I personally checked the Kazakh translation on the website and discovered an important content error. On the Education page, the university name was incorrectly displayed as "ҚазҰТБ" instead of the correct name "ҚБТУ". I corrected this translation because the university name is important personal information and must be accurate.
+I personally checked the Kazakh translation on the website and discovered an important content error. On the home and Education pages, the university name was incorrectly displayed as "ҚазҰТУ" (a different university) instead of "ҚБТУ". I corrected this translation because the university name is important personal information and must be accurate.
 
-Another testing contribution came from my classmate Elvira. She checked the website on her phone and did not identify any major problems with its display or navigation. The website opened correctly on both her phone and a laptop.
+Another testing contribution came from my classmate Elvira. She checked the website on her phone and did not identify any major problems with its display or navigation. The website opened correctly on her phone.
 
 This experience taught me that AI-generated code should never be accepted without verification. AI tools can save development time, but they do not always understand the project context or detect incorrect content. Human testing is still necessary, especially for personal information, translations and actual browser behaviour.
 
@@ -24,7 +24,7 @@ This experience taught me that AI-generated code should never be accepted withou
 
 Although the website is functional, some limitations remain.
 
-First, the website depends on JavaScript for language switching and rendering translated content. If JavaScript is disabled, the full multilingual experience will not work as intended.
+First, the website depends on JavaScript for language switching and rendering translated content. If JavaScript is disabled, the free hosting shows only its own message instead of the site.
 
 Second, the website is currently maintained through manual file uploads to InfinityFree. This means that every update requires uploading the modified files again. An automated deployment workflow would make maintenance easier.
 
