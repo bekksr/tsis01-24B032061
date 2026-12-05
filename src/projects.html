@@ -26,7 +26,7 @@
         <span data-i18n="site.name">Bekarys</span>
         <span class="tagline" data-i18n="site.tagline">Information Systems student — portfolio</span>
       </a>
-      <nav id="site-nav" aria-label="Main navigation">
+      <nav id="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label" data-i18n-attr-key="nav.label">
         <ul class="nav-links">
           <li><a href="index.html" data-i18n="nav.home">Home</a></li>
           <li><a href="education.html" data-i18n="nav.education">Education</a></li>
@@ -37,12 +37,12 @@
           <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
         </ul>
       </nav>
-      <div class="lang-switch" role="group" aria-label="Language">
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label" data-i18n-attr-key="lang.label">
         <button type="button" data-lang-btn="kk" data-testid="lang-kk" aria-pressed="false">KK</button>
         <button type="button" data-lang-btn="ru" data-testid="lang-ru" aria-pressed="false">RU</button>
         <button type="button" data-lang-btn="en" data-testid="lang-en" aria-pressed="true">EN</button>
       </div>
-      <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav" aria-label="Menu" data-i18n-attr="aria-label" data-i18n-attr-key="nav.menu">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
       </button>
     </div>
@@ -56,21 +56,21 @@
       <div class="card-grid">
         <article class="card reveal">
           <span class="eyebrow" data-i18n="projects.p1.type">Individual project</span>
-          <h3 data-i18n="projects.p1.title">Smart Campus</h3>
+          <h2 data-i18n="projects.p1.title">Smart Campus</h2>
           <p data-i18n="projects.p1.text">An application that shows the availability of university rooms. Built with React, TypeScript and Vite.</p>
           <span class="stack" data-i18n="projects.p1.stack">Technologies: React, TypeScript, Vite</span>
         </article>
 
         <article class="card reveal">
           <span class="eyebrow" data-i18n="projects.p2.type">Team project</span>
-          <h3 data-i18n="projects.p2.title">FoodDelivery</h3>
+          <h2 data-i18n="projects.p2.title">FoodDelivery</h2>
           <p data-i18n="projects.p2.text">A food delivery project completed in a team. My contribution was the AUTH and CORE parts.</p>
           <span class="stack" data-i18n="projects.p2.stack">Technologies: Django REST Framework, JWT authentication</span>
         </article>
 
         <article class="card reveal">
           <span class="eyebrow" data-i18n="projects.p3.type">Team project</span>
-          <h3 data-i18n="projects.p3.title">Jedel.Group</h3>
+          <h2 data-i18n="projects.p3.title">Jedel.Group</h2>
           <p data-i18n="projects.p3.text">A team ERP and purchasing system project. My contribution was User Acceptance Testing and a Security Requirement Audit.</p>
           <span class="stack" data-i18n="projects.p3.stack">Roles: UAT, security requirement audit</span>
         </article>
