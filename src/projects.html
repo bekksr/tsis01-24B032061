@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" data-page="projects">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Bekarys</title>
+  <meta name="description" content="My study projects: Smart Campus, FoodDelivery and Jedel.Group — real roles and technologies.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("bekarys-portfolio-lang");
+        if (saved === "kk" || saved === "ru" || saved === "en") {
+          document.documentElement.lang = saved;
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <span data-i18n="site.name">Bekarys</span>
+        <span class="tagline" data-i18n="site.tagline">Information Systems student — portfolio</span>
+      </a>
+      <nav id="site-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="subjects.html" data-i18n="nav.subjects">Subjects</a></li>
+          <li><a href="activities.html" data-i18n="nav.activities">Activities</a></li>
+          <li><a href="projects.html" aria-current="page" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="plans.html" data-i18n="nav.plans">Future Plans</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="kk" data-testid="lang-kk" aria-pressed="false">KK</button>
+        <button type="button" data-lang-btn="ru" data-testid="lang-ru" aria-pressed="false">RU</button>
+        <button type="button" data-lang-btn="en" data-testid="lang-en" aria-pressed="true">EN</button>
+      </div>
+      <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section container" data-section="projects">
+      <h1 data-i18n="projects.heading">Projects</h1>
+      <p class="lead" data-i18n="projects.intro">My study projects. Each card shows the project type and my actual role.</p>
+
+      <div class="card-grid">
+        <article class="card reveal">
+          <span class="eyebrow" data-i18n="projects.p1.type">Individual project</span>
+          <h3 data-i18n="projects.p1.title">Smart Campus</h3>
+          <p data-i18n="projects.p1.text">An application that shows the availability of university rooms. Built with React, TypeScript and Vite.</p>
+          <span class="stack" data-i18n="projects.p1.stack">Technologies: React, TypeScript, Vite</span>
+        </article>
+
+        <article class="card reveal">
+          <span class="eyebrow" data-i18n="projects.p2.type">Team project</span>
+          <h3 data-i18n="projects.p2.title">FoodDelivery</h3>
+          <p data-i18n="projects.p2.text">A food delivery project completed in a team. My contribution was the AUTH and CORE parts.</p>
+          <span class="stack" data-i18n="projects.p2.stack">Technologies: Django REST Framework, JWT authentication</span>
+        </article>
+
+        <article class="card reveal">
+          <span class="eyebrow" data-i18n="projects.p3.type">Team project</span>
+          <h3 data-i18n="projects.p3.title">Jedel.Group</h3>
+          <p data-i18n="projects.p3.text">A team ERP and purchasing system project. My contribution was User Acceptance Testing and a Security Requirement Audit.</p>
+          <span class="stack" data-i18n="projects.p3.stack">Roles: UAT, security requirement audit</span>
+        </article>
+      </div>
+
+      <p class="note" data-i18n="projects.noLinks">Private repository links are not published. Only verified public links are shown.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span data-i18n="footer.rights">Personal portfolio. 2026.</span>
+      <a href="https://github.com/bekksr" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">My GitHub profile</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

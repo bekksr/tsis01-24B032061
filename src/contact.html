@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" data-page="contact">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Bekarys</title>
+  <meta name="description" content="Contact Bekarys: mail form, GitHub link and privacy statement.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("bekarys-portfolio-lang");
+        if (saved === "kk" || saved === "ru" || saved === "en") {
+          document.documentElement.lang = saved;
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <span data-i18n="site.name">Bekarys</span>
+        <span class="tagline" data-i18n="site.tagline">Information Systems student — portfolio</span>
+      </a>
+      <nav id="site-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="subjects.html" data-i18n="nav.subjects">Subjects</a></li>
+          <li><a href="activities.html" data-i18n="nav.activities">Activities</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="plans.html" data-i18n="nav.plans">Future Plans</a></li>
+          <li><a href="contact.html" aria-current="page" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="kk" data-testid="lang-kk" aria-pressed="false">KK</button>
+        <button type="button" data-lang-btn="ru" data-testid="lang-ru" aria-pressed="false">RU</button>
+        <button type="button" data-lang-btn="en" data-testid="lang-en" aria-pressed="true">EN</button>
+      </div>
+      <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section container" data-section="contact">
+      <h1 data-i18n="contact.heading">Contact</h1>
+      <p class="lead" data-i18n="contact.description">Contact Bekarys: mail form, GitHub link and privacy statement.</p>
+
+      <ul class="contact-list">
+        <li>
+          <a href="https://github.com/bekksr" target="_blank" rel="noopener noreferrer" data-i18n="contact.github">My GitHub profile</a>
+        </li>
+      </ul>
+
+      <h2 data-i18n="contact.form.heading">Send a message</h2>
+      <p class="lead" data-i18n="contact.form.explain">Pressing the button opens your own email application, and sending is completed there.</p>
+
+      <form id="contact-form" novalidate>
+        <div class="form-field">
+          <label for="cf-name" data-i18n="contact.form.name">Name</label>
+          <input type="text" id="cf-name" name="name" autocomplete="name" required aria-describedby="cf-name-error">
+          <p class="error" id="cf-name-error" role="alert" data-i18n="contact.form.errName">Please enter your name.</p>
+        </div>
+
+        <div class="form-field">
+          <label for="cf-email" data-i18n="contact.form.email">Email</label>
+          <input type="email" id="cf-email" name="email" autocomplete="email" required aria-describedby="cf-email-error">
+          <p class="error" id="cf-email-error" role="alert" data-i18n="contact.form.errEmail">Please enter a valid email address.</p>
+        </div>
+
+        <div class="form-field">
+          <label for="cf-message" data-i18n="contact.form.message">Message</label>
+          <textarea id="cf-message" name="message" required aria-describedby="cf-message-error"></textarea>
+          <p class="error" id="cf-message-error" role="alert" data-i18n="contact.form.errMessage">Please enter a message.</p>
+        </div>
+
+        <button type="submit" class="btn btn-primary" data-i18n="contact.form.send">Open email application</button>
+        <p class="status" id="cf-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="privacy" data-section="privacy">
+        <h2 data-i18n="privacy.heading">Privacy</h2>
+        <ul>
+          <li data-i18n="privacy.p1">The site displays only the information published on its pages.</li>
+          <li data-i18n="privacy.p2">No accounts, analytics or tracking are used.</li>
+          <li data-i18n="privacy.p3">The contact form opens your own email application; messages are not stored by the website, the website does not send them itself, and delivery cannot be confirmed.</li>
+          <li data-i18n="privacy.p4">The selected language may be stored only in your browser (localStorage) and is never sent anywhere.</li>
+          <li data-i18n="privacy.p5">No private phone number, home address, grades or documents are published.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span data-i18n="footer.rights">Personal portfolio. 2026.</span>
+      <a href="https://github.com/bekksr" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">My GitHub profile</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/contact.js"></script>
+</body>
+</html>
