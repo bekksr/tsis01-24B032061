@@ -294,7 +294,7 @@ input, textarea {
   color: var(--text);
   font: inherit;
 }
-input:focus, textarea:focus { border-color: var(--accent); outline: none; }
+input:focus, textarea:focus { border-color: var(--accent); }
 input[aria-invalid="true"], textarea[aria-invalid="true"] { border-color: #f87171; }
 textarea { min-height: 140px; resize: vertical; }
 
