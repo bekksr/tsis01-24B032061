@@ -72,6 +72,7 @@ class Runner:
     def shot(self, page, test_id):
         EVIDENCE.mkdir(parents=True, exist_ok=True)
         name = f"{test_id.lower().replace('-', '')}.png"
+        page.wait_for_timeout(800)  # let CSS transitions (0.2 s) and card reveal (0.5 s) finish
         page.screenshot(path=str(EVIDENCE / name))
         return f"docs/evidence/{name}"
 
