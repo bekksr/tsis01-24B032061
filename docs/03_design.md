@@ -117,7 +117,7 @@ Traceability from design elements to requirements:
 
 - The primary navigation lists all seven pages on every page. The current page is marked with `aria-current="page"`.
 - Desktop: links are shown in a row.
-- Mobile (below about 768 px): the links collapse into a menu. The menu button has `data-testid="menu"`, `aria-expanded` and `aria-controls`. It opens and closes by mouse, touch and keyboard (Enter, Space, Escape closes).
+- Mobile (below about 820 px): the links collapse into a menu. The menu button has `data-testid="menu"`, `aria-expanded` and `aria-controls`. It opens and closes by mouse, touch and keyboard (Enter, Space, Escape closes).
 - Internal links are relative (`education.html`), so the site works from any path on the host. External links (GitHub) use HTTPS, open with `rel="noopener noreferrer"` and have a descriptive label.
 - Language is kept when moving between pages (see below).
 
