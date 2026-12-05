@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | InfinityFree (free plan), subdomain `24b032061.freedev.app` | Static hosting of the website (`src/` uploaded to `htdocs`) | yes, valid certificate (T-14, browser shows "connection is secure") |
 | GitHub | Public source repository `https://github.com/bekksr/tsis01-24B032061` | yes |
-| Bolt.new | Vibe-coding platform that generated the first version: `https://bolt.new/~/github-jlugepj3` | yes |
+| Bolt.new | Vibe-coding platform that generated the first version; public copy of the project published by Bolt: `https://bekksr-tsis01-24b032-rdbt.bolt.host` | yes |
 
 ## Public URL
 
@@ -41,3 +41,13 @@ All on 2026-12-05 (details in `docs/04_testing.md` and `docs/tests.csv`):
 - The free plan answers every first visit with a JavaScript cookie check (`/aes.js`). With JavaScript disabled the visitor sees only "This site requires Javascript to work", not the English fallback text (D-10, T-16).
 - The host shows a warning that a new domain can take up to 72 hours to be reachable everywhere because of DNS caching; on launch day the site already opened on a laptop and a phone.
 - Uploading is manual (File Manager); every change in `src/` has to be uploaded again.
+
+## Bolt.new published copy
+
+The Bolt.new workspace (`https://bolt.new/~/github-jlugepj3`) opens only for its owner, so the project was also published from Bolt to `https://bekksr-tsis01-24b032-rdbt.bolt.host` on 2026-12-06 (UTC+5). For this Bolt added `package.json` and `scripts/build.mjs` (commit `f6748f0`); the script only copies `src/` to `dist/` and has no dependencies. The graded website is the InfinityFree site above.
+
+Checks on the Bolt copy on 2026-12-06 (UTC+5):
+
+- The CSS and JS files are identical to `src/`. Bolt rewrites the HTML when publishing: links become `/education` instead of `education.html`, and it adds its own badge script `https://bolt.new/badge.js` and preview-image meta tags.
+- Navigation through all 7 pages works; language switching, form validation, 375 px layout, keyboard focus, labels, HTTPS and the required markers pass (T-02 to T-12, T-14, T-15 run against this copy; results not stored in `docs/tests.csv`).
+- Because of the injected badge script the copy does not meet the "no external scripts" rule (T-13 FAIL there). This cannot be changed from the repository, so the InfinityFree site remains the official one.
