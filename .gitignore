@@ -8,3 +8,5 @@ dist/
 .vscode/
 .idea/
 .bolt/
+.venv/
+__pycache__/

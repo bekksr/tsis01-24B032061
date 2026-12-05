@@ -70,15 +70,30 @@
     }
   }
 
+  // True only if localStorage can really be written (an empty value is not "blocked").
+  function storageWorks() {
+    try {
+      localStorage.setItem("bekarys-portfolio-test", "1");
+      localStorage.removeItem("bekarys-portfolio-test");
+      return true;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  // Fallback when storage is blocked: carry the language in ?lang= on internal links.
+  // Links stay relative so the site works in any folder.
   function appendLangToLinks(code) {
-    if (readStorage() !== null) return; // storage works: pages read the saved value
-    var links = document.querySelectorAll('a[href$=".html"]');
+    if (storageWorks()) return;
+    var links = document.querySelectorAll('a[href*=".html"]');
     for (var i = 0; i < links.length; i++) {
       var link = links[i];
-      if (/^https?:/i.test(link.getAttribute("href"))) continue;
-      var url = new URL(link.getAttribute("href"), window.location.href);
-      url.searchParams.set("lang", code);
-      link.setAttribute("href", url.pathname + "?" + url.searchParams.toString());
+      var raw = link.getAttribute("href");
+      if (/^[a-z][a-z0-9+.-]*:/i.test(raw) || raw.charAt(0) === "#") continue;
+      var hashAt = raw.indexOf("#");
+      var hash = hashAt === -1 ? "" : raw.slice(hashAt);
+      var path = raw.split("#")[0].split("?")[0];
+      link.setAttribute("href", path + "?lang=" + code + hash);
     }
   }
 
