@@ -1,1 +1,28 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,The website shall provide separate Home Education Subjects Activities Projects Future Plans and Contact & Privacy pages with consistent navigation.,high,1
+FR-02,FR,,Every main page shall provide language controls with data-testid values lang-kk lang-ru and lang-en.,high,1
+FR-03,FR,,The website shall provide complete essential navigation content controls validation messages and page metadata in Kazakh Russian and English.,high,1
+FR-04,FR,,Changing the language shall update the document html lang attribute and keep the visitor on the equivalent current page where practical.,high,1
+FR-05,FR,,The Contact page shall provide name email and message fields with client-side validation and a clearly explained mailto handoff.,high,2
+FR-06,FR,,The Contact & Privacy page shall explain what information is displayed whether visitor data is stored and the limitations of the mailto contact workflow.,high,2
+FR-07,FR,,Each page shall use semantic page structure meaningful title metadata UTF-8 accessible navigation controls and the required data-section markers intro education subjects activities projects plans contact and privacy on their corresponding content blocks.,high,1
+FR-08,FR,,Project and professional links shall have descriptive labels and open only reviewed public destinations.,medium,2
+NFR-01,NFR,,At a 375 CSS-pixel viewport the website shall not have horizontal page scrolling and its content and navigation shall remain usable.,high,2
+NFR-02,NFR,,The interface shall support keyboard navigation visible focus labels for form controls and meaningful alternative text for informative images.,high,2
+NFR-03,NFR,,The website shall minimise personal data and shall not store visitor messages or personal information on a project server.,high,1
+NFR-04,NFR,,The deployed website and all externally loaded assets shall use HTTPS and the public repository shall contain no passwords tokens or API keys.,high,2
+NFR-05,NFR,,Navigation language controls and form feedback shall use consistent labels and understandable instructions across all supported languages.,high,2
+NFR-06,NFR,,The source code shall use a clear reusable page structure and a centralised approach to translations so content can be maintained consistently.,medium,1
+NFR-07,NFR,,The website shall avoid unnecessary dependencies and use appropriately sized images and assets to support reasonable loading performance.,medium,2
+US-01,US,FR-01,As a visitor I want to navigate between the portfolio pages so that I can find the information relevant to me.,high,1
+AC-01,AC,US-01,Given any main page When I use the primary navigation Then the selected destination page opens and the navigation remains available.,high,1
+US-02,US,FR-02;FR-03;FR-04,As a Kazakh Russian or English speaking visitor I want to switch the site language so that I can read the portfolio in my preferred language.,high,1
+AC-02,AC,US-02,Given a main page When I select KK RU or EN Then the visible essential content changes to that language the html lang attribute is updated and the equivalent page remains open where practical.,high,1
+US-03,US,FR-01;FR-08,As a recruiter or developer I want to review education subjects activities and projects so that I can understand the student's background and experience.,high,1
+AC-03,AC,US-03,Given the portfolio When I open Education Subjects Activities or Projects Then each page displays its relevant content and any project link has a descriptive label and a reviewed public destination.,high,1
+US-04,US,FR-05,As a visitor I want to complete a contact form so that I can prepare a message to the student.,high,2
+AC-04,AC,US-04,Given the Contact page When I submit the form with missing or invalid required values Then validation feedback is shown and the mailto handoff does not start.,high,2
+US-05,US,FR-05;FR-06,As a visitor I want to understand what happens when I submit the contact form so that I know whether my message is stored or sent by the website.,high,2
+AC-05,AC,US-05,Given valid contact form values When I submit the form Then the configured email handler opens with a prefilled recipient subject and message and the page explains that the website does not store or confirm delivery.,high,2
+US-06,US,FR-07;FR-08,As a visitor using a phone or keyboard I want the website controls and content to remain accessible so that I can use the portfolio on different devices and without a mouse.,high,2
+AC-06,AC,US-06,Given a 375 CSS-pixel viewport or keyboard-only navigation When I browse the main pages Then there is no horizontal page scrolling controls can be reached and operated by keyboard and informative images have meaningful alt text.,high,2
