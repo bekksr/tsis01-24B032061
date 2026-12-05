@@ -318,10 +318,10 @@ Two notes: I could not actually open the site in a browser from here, so it's wo
 ## Changes made
 
 - The defects were fixed outside Bolt with help from Claude (see `ai/exchange-04.md`) and committed in `8e2a043`.
-- The Bolt project itself was not updated; the GitHub repository is the single source of truth.
+- The Bolt project was not used to fix the code; the GitHub repository is the single source of truth. Later the Bolt project was synced from GitHub and published to a public address; Bolt added `package.json` and `scripts/build.mjs` for this (commit `f6748f0`, see `docs/06_deployment.md`).
 
 ## Verification sources
 
 - Browser checks in Chromium at 1280 px and 375 px (`tests/e2e_check.py`, later `tests/run_tests.py`).
 - Comparison of the first output with the fixed version: `git diff ab10343 8e2a043 -- src/`.
-- Bolt.new project: https://bolt.new/~/github-jlugepj3
+- Bolt.new project: https://bolt.new/~/github-jlugepj3 (opens only for the owner); published copy: https://bekksr-tsis01-24b032-rdbt.bolt.host
