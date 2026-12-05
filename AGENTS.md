@@ -14,6 +14,7 @@ Bekarys — Personal Portfolio: a public, static, multi-page personal website fo
 ## Commands
 
 - Run locally: open `src/index.html` in a browser, or from the repo root run `python3 -m http.server 8000 --directory src` and open `http://localhost:8000`.
+- Run tests: `python3 -m venv .venv && .venv/bin/pip install playwright`, then `.venv/bin/python tests/run_tests.py --base http://localhost:8000/` (writes `docs/tests.csv` and `docs/evidence/tNN.png`).
 - Check for insecure assets: `grep -rn "http://" src/` (must return nothing).
 - Check for secrets before every commit: `git diff --staged` and review.
 - Deploy: upload the contents of `src/` to InfinityFree `htdocs` (File Manager or FTP). Use the HTTPS URL.
