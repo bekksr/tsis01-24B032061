@@ -51,7 +51,7 @@ Performed on the deployed site with one person other than the student (test T-19
 | --- | --- | --- | --- | --- | --- |
 | 2026-12-05 | Elvira | iPhone 15, Safari | Find where the student studies; switch the site to Kazakh, then Russian; find the projects; find the contact form and submit it empty | Everything worked; nothing she disliked | PASS |
 
-Manual results by the student (2026-12-05): T-17 PASS (the Mail app opened with the correct recipient and a Russian subject and body), T-18 PASS (keyboard only, focus visible), T-20 FAIL (letters display correctly, but the Kazakh text names the wrong university, D-11).
+Manual results by the student (2026-12-05): T-17 PASS (the Mail app opened with the correct recipient and a Russian subject and body), T-18 PASS (keyboard only, focus visible), T-20 FAIL (letters display correctly, but the Kazakh text names the wrong university, D-11; fixed and re-uploaded the same day).
 
 ## Defects and corrections
 
@@ -67,7 +67,7 @@ Manual results by the student (2026-12-05): T-17 PASS (the Mail app opened with 
 | D-08 | Heading levels skip from h1 to h3; form field focus is border-only; some aria-labels stay English | agentic review | fixed (R-06 to R-08 in `05_ai_review.md`) | commits 9154add, 97896c4, 7a03b98 |
 | D-09 | When storage worked but no language was saved yet (first visit), internal links still received `?lang=`; links with a `#anchor` were skipped by the fallback | local development (fix supplied by the student) | fixed | commit 83cfbef (`i18n.js`, `storageWorks()`) |
 | D-10 | On the deployed site, with JavaScript disabled, the visitor sees only the host's message "This site requires Javascript to work" instead of the English page. InfinityFree's free plan sends a JavaScript cookie check (`/aes.js`) before serving any page. | automated test T-16 on the deployed site | known limitation, not fixable on this hosting plan | — (the site itself passes T-16 locally) |
-| D-11 | The Kazakh text calls the university "ҚазҰТУ", which is the abbreviation of a different university; KBTU in Kazakh is ҚБТУ (Қазақстан-Британ техникалық университеті). Four keys are affected: `home.intro`, `home.card.education.text`, `education.description`, `education.university.title`. The error came from the generated translation. | student, manual test T-20 on phone and laptop | open | |
+| D-11 | The Kazakh text calls the university "ҚазҰТУ", which is the abbreviation of a different university; KBTU in Kazakh is ҚБТУ (Қазақстан-Британ техникалық университеті). Four keys are affected: `home.intro`, `home.card.education.text`, `education.description`, `education.university.title`. The error came from the generated translation. | student, manual test T-20 on phone and laptop | fixed; deployed file re-uploaded and checked on 2026-12-05 | commit eb79a0d (`translations.js`) |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 

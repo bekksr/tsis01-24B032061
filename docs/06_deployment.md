@@ -34,7 +34,7 @@ All on 2026-12-05 (details in `docs/04_testing.md` and `docs/tests.csv`):
 - Automated suite `tests/run_tests.py --base https://24b032061.freedev.app/`: T-01 to T-15 PASS, T-16 FAIL (see limitations).
 - T-14: all 7 pages load over HTTPS with a valid certificate and no `http://` request.
 - The 7 HTML, 1 CSS and 4 JS files served by the host were compared with `src/`: identical, nothing injected.
-- Manual tests in all three languages on a laptop and a phone: T-17 (email handoff) PASS, T-18 (keyboard) PASS, T-19 (another person, iPhone 15, Safari) PASS, T-20 (Kazakh text on a phone) FAIL because of the wrong university name, D-11.
+- Manual tests in all three languages on a laptop and a phone: T-17 (email handoff) PASS, T-18 (keyboard) PASS, T-19 (another person, iPhone 15, Safari) PASS, T-20 (Kazakh text on a phone) FAIL because of the wrong university name, D-11. After the fix `assets/js/translations.js` was uploaded again; the deployed file was compared with `src/` (identical) and the automated suite was re-run with the same results (T-01 to T-15 PASS, T-16 FAIL).
 
 ## Hosting limitations
 
