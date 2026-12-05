@@ -163,7 +163,9 @@ main { padding: var(--space-8) 0 var(--space-12); }
   font-size: 1.4rem;
   line-height: 1.2;
 }
-.section h3 { margin: 0 0 var(--space-2); font-size: 1.1rem; line-height: 1.2; }
+.section h3,
+.section .card h2,
+.section .timeline h2 { margin: 0 0 var(--space-2); font-size: 1.1rem; line-height: 1.2; }
 
 .lead { color: var(--muted); max-width: 62ch; margin: 0 0 var(--space-6); }
 
@@ -248,6 +250,7 @@ main { padding: var(--space-8) 0 var(--space-12); }
   border-radius: 50%;
   background: var(--accent);
 }
+.timeline h2,
 .timeline h3 { margin-bottom: var(--space-2); }
 .timeline p { color: var(--muted); margin: 0; }
 
