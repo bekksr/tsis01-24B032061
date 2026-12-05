@@ -1,6 +1,6 @@
 # Testing, security and quality
 
-**Status:** partly complete. The automated suite has been run on a local server and on the deployed site `https://24b032061.freedev.app/` (both 2026-12-05). Manual tests T-17 to T-20 and testing with another person have **not** been done yet.
+**Status:** the automated suite has been run on a local server and on the deployed site `https://24b032061.freedev.app/`, and the manual tests T-17 to T-20, including one with another person, were done on the deployed site (all 2026-12-05).
 
 ## Automated checks
 
@@ -43,15 +43,15 @@ Note: re-running `tests/run_tests.py` rewrites the automated rows of `tests.csv`
 
 Earlier, before the review fixes, an ad-hoc script (`tests/e2e_check.py`) found the defects D-01 to D-03 listed below.
 
-**Still to do:** the manual tests T-17 to T-20.
-
 ## Manual user testing
 
-Not yet performed. Requirement: at least one person other than the student tests the site.
+Performed on the deployed site with one person other than the student (test T-19). The student also ran the manual tests T-17, T-18 and T-20 on the live site; their results are in `docs/tests.csv`.
 
 | Date | Tester (first name or "friend", no private data) | Device and browser | Tasks given | What the tester found | Result |
 | --- | --- | --- | --- | --- | --- |
-| | | | | | |
+| 2026-12-05 | Elvira | iPhone 15, Safari | Find where the student studies; switch the site to Kazakh, then Russian; find the projects; find the contact form and submit it empty | Everything worked; nothing she disliked | PASS |
+
+Manual results by the student (2026-12-05): T-17 PASS (the Mail app opened with the correct recipient and a Russian subject and body), T-18 PASS (keyboard only, focus visible), T-20 FAIL (letters display correctly, but the Kazakh text names the wrong university, D-11).
 
 ## Defects and corrections
 
@@ -67,6 +67,7 @@ Not yet performed. Requirement: at least one person other than the student tests
 | D-08 | Heading levels skip from h1 to h3; form field focus is border-only; some aria-labels stay English | agentic review | fixed (R-06 to R-08 in `05_ai_review.md`) | commits 9154add, 97896c4, 7a03b98 |
 | D-09 | When storage worked but no language was saved yet (first visit), internal links still received `?lang=`; links with a `#anchor` were skipped by the fallback | local development (fix supplied by the student) | fixed | commit 83cfbef (`i18n.js`, `storageWorks()`) |
 | D-10 | On the deployed site, with JavaScript disabled, the visitor sees only the host's message "This site requires Javascript to work" instead of the English page. InfinityFree's free plan sends a JavaScript cookie check (`/aes.js`) before serving any page. | automated test T-16 on the deployed site | known limitation, not fixable on this hosting plan | — (the site itself passes T-16 locally) |
+| D-11 | The Kazakh text calls the university "ҚазҰТУ", which is the abbreviation of a different university; KBTU in Kazakh is ҚБТУ (Қазақстан-Британ техникалық университеті). Four keys are affected: `home.intro`, `home.card.education.text`, `education.description`, `education.university.title`. The error came from the generated translation. | student, manual test T-20 on phone and laptop | open | |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 
