@@ -1,4 +1,8 @@
-URL: https://
+URL: https://24b032061.freedev.app/
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required (the site has no login)
 Known limitations:
+- On the free InfinityFree plan the site needs JavaScript: with JavaScript disabled the host shows only its own message (D-10, T-16).
+- Kazakh and Russian text is applied by JavaScript; the HTML itself contains only the English text.
+- The contact form only opens the visitor's own email application (mailto:); it needs a configured mail app and the site does not send or store messages.
+- Updates are uploaded to the host by hand through the File Manager.
