@@ -10,7 +10,7 @@
 
 - Repository: https://github.com/bekksr/tsis01-24B032061
 - Website: https://24b032061.freedev.app/ (InfinityFree, HTTPS)
-- Vibe-coding platform: Bolt.new — https://bolt.new/~/github-jlugepj3
+- Vibe-coding platform: Bolt.new — https://bekksr-tsis01-24b032-rdbt.bolt.host
 
 ## Scope
 
