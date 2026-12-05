@@ -1,2 +1,3 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/bekksr/tsis01-24B032061
+Vibe platform: Bolt.new
+Vibe platform project: https://bolt.new/~/github-jlugepj3
