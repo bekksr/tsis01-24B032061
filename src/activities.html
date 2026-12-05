@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Activities — Bekarys</title>
+  <meta name="description" content="My personal interests: programming, technology, gym and football.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("bekarys-portfolio-lang");
+        if (saved === "kk" || saved === "ru" || saved === "en") {
+          document.documentElement.lang = saved;
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <span data-i18n="site.name">Bekarys</span>
+        <span class="tagline" data-i18n="site.tagline">Information Systems student — portfolio</span>
+      </a>
+      <nav id="site-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="subjects.html" data-i18n="nav.subjects">Subjects</a></li>
+          <li><a href="activities.html" aria-current="page" data-i18n="nav.activities">Activities</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="plans.html" data-i18n="nav.plans">Future Plans</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="kk" data-testid="lang-kk" aria-pressed="false">KK</button>
+        <button type="button" data-lang-btn="ru" data-testid="lang-ru" aria-pressed="false">RU</button>
+        <button type="button" data-lang-btn="en" data-testid="lang-en" aria-pressed="true">EN</button>
+      </div>
+      <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section container" data-section="activities">
+      <h1 data-i18n="activities.heading">Activities & Interests</h1>
+      <p class="lead" data-i18n="activities.intro">My personal interests. These are not professional achievements, just things I do in my free time.</p>
+
+      <div class="card-grid">
+        <article class="card reveal">
+          <h3 data-i18n="activities.a1.title">Programming</h3>
+          <p data-i18n="activities.a1.text">In my free time I work on personal projects and try new technologies.</p>
+        </article>
+        <article class="card reveal">
+          <h3 data-i18n="activities.a2.title">Technology</h3>
+          <p data-i18n="activities.a2.text">I follow news about devices and software.</p>
+        </article>
+        <article class="card reveal">
+          <h3 data-i18n="activities.a3.title">Gym</h3>
+          <p data-i18n="activities.a3.text">Regular training helps me keep healthy and disciplined.</p>
+        </article>
+        <article class="card reveal">
+          <h3 data-i18n="activities.a4.title">Football</h3>
+          <p data-i18n="activities.a4.text">I play football — I enjoy the team game and being active.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span data-i18n="footer.rights">Personal portfolio. 2026.</span>
+      <a href="https://github.com/bekksr" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">My GitHub profile</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

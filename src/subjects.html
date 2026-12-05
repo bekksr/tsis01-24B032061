@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subjects — Bekarys</title>
+  <meta name="description" content="The disciplines I study at university: programming, algorithms, databases, web development and more.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("bekarys-portfolio-lang");
+        if (saved === "kk" || saved === "ru" || saved === "en") {
+          document.documentElement.lang = saved;
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <span data-i18n="site.name">Bekarys</span>
+        <span class="tagline" data-i18n="site.tagline">Information Systems student — portfolio</span>
+      </a>
+      <nav id="site-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="subjects.html" aria-current="page" data-i18n="nav.subjects">Subjects</a></li>
+          <li><a href="activities.html" data-i18n="nav.activities">Activities</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="plans.html" data-i18n="nav.plans">Future Plans</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="kk" data-testid="lang-kk" aria-pressed="false">KK</button>
+        <button type="button" data-lang-btn="ru" data-testid="lang-ru" aria-pressed="false">RU</button>
+        <button type="button" data-lang-btn="en" data-testid="lang-en" aria-pressed="true">EN</button>
+      </div>
+      <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section container" data-section="subjects">
+      <h1 data-i18n="subjects.heading">Subjects</h1>
+      <p class="lead" data-i18n="subjects.intro">The main university disciplines and what they cover:</p>
+
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden">University disciplines and what they cover</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-i18n="subjects.table.col1">Discipline</th>
+              <th scope="col" data-i18n="subjects.table.col2">What it covers</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-i18n="subjects.s1.name">Programming Principles I</td>
+              <td data-i18n="subjects.s1.cover">Programming fundamentals</td>
+            </tr>
+            <tr>
+              <td data-i18n="subjects.s2.name">Programming Principles II</td>
+              <td data-i18n="subjects.s2.cover">Development of programming skills</td>
+            </tr>
+            <tr>
+              <td data-i18n="subjects.s3.name">Algorithms and Data Structures</td>
+              <td data-i18n="subjects.s3.cover">Computer Science</td>
+            </tr>
+            <tr>
+              <td data-i18n="subjects.s4.name">Object-Oriented Programming and Design</td>
+              <td data-i18n="subjects.s4.cover">OOP</td>
+            </tr>
+            <tr>
+              <td data-i18n="subjects.s5.name">Databases</td>
+              <td data-i18n="subjects.s5.cover">Database Systems</td>
+            </tr>
+            <tr>
+              <td data-i18n="subjects.s6.name">Web Development</td>
+              <td data-i18n="subjects.s6.cover">Web Development</td>
+            </tr>
+            <tr>
+              <td data-i18n="subjects.s7.name">Software Development Tools</td>
+              <td data-i18n="subjects.s7.cover">Software Development Tools</td>
+            </tr>
+            <tr>
+              <td data-i18n="subjects.s8.name">IT Infrastructure and Computer Networks</td>
+              <td data-i18n="subjects.s8.cover">Networks and infrastructure</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span data-i18n="footer.rights">Personal portfolio. 2026.</span>
+      <a href="https://github.com/bekksr" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">My GitHub profile</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

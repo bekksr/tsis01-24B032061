@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Future Plans — Bekarys</title>
+  <meta name="description" content="My study and career goals: improving skills, gaining experience, cybersecurity and useful applications.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("bekarys-portfolio-lang");
+        if (saved === "kk" || saved === "ru" || saved === "en") {
+          document.documentElement.lang = saved;
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <span data-i18n="site.name">Bekarys</span>
+        <span class="tagline" data-i18n="site.tagline">Information Systems student — portfolio</span>
+      </a>
+      <nav id="site-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education</a></li>
+          <li><a href="subjects.html" data-i18n="nav.subjects">Subjects</a></li>
+          <li><a href="activities.html" data-i18n="nav.activities">Activities</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="plans.html" aria-current="page" data-i18n="nav.plans">Future Plans</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang-btn="kk" data-testid="lang-kk" aria-pressed="false">KK</button>
+        <button type="button" data-lang-btn="ru" data-testid="lang-ru" aria-pressed="false">RU</button>
+        <button type="button" data-lang-btn="en" data-testid="lang-en" aria-pressed="true">EN</button>
+      </div>
+      <button type="button" class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section container" data-section="plans">
+      <h1 data-i18n="plans.heading">Future Plans</h1>
+      <p class="lead" data-i18n="plans.intro">These are my goals. They are not achievements — they are the road ahead.</p>
+
+      <div class="card-grid">
+        <article class="card reveal">
+          <h3 data-i18n="plans.g1.title">Improve my skills</h3>
+          <p data-i18n="plans.g1.text">Keep improving my software development skills.</p>
+        </article>
+        <article class="card reveal">
+          <h3 data-i18n="plans.g2.title">Gain experience</h3>
+          <p data-i18n="plans.g2.text">Get practical programming experience on real tasks.</p>
+        </article>
+        <article class="card reveal">
+          <h3 data-i18n="plans.g3.title">Cybersecurity</h3>
+          <p data-i18n="plans.g3.text">Develop my knowledge of cybersecurity.</p>
+        </article>
+        <article class="card reveal">
+          <h3 data-i18n="plans.g4.title">Useful applications</h3>
+          <p data-i18n="plans.g4.text">Build applications that are useful in the real world.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span data-i18n="footer.rights">Personal portfolio. 2026.</span>
+      <a href="https://github.com/bekksr" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">My GitHub profile</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/translations.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
