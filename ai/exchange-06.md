@@ -2,7 +2,7 @@
 id: 6
 date: 2026-12-05
 tool: Claude (claude.ai chat)
-model:
+model: Claude Sonnet 5.5 (medium)
 stage: review
 ---
 ## Prompt summary

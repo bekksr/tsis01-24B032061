@@ -2,7 +2,7 @@
 
 ## Context given to the agent
 
-- **Tool:** Claude (claude.ai chat). Model: _[fill in the model name shown in the chat interface]_. Review date: 2026-12-05.
+- **Tool:** Claude (claude.ai chat). Model: Claude Sonnet 5.5 (medium). Review date: 2026-12-05.
 - **Documents provided:** requirements baseline and Agile plan, content inventory and privacy assessment, `requirements.csv`, the project roadmap, the TSIS #01 submission guide and course slides, and the course template archive.
 - **Repository:** `https://github.com/bekksr/tsis01-24B032061` (public). The repository page could be read; the `docs/` folder could not be read by the agent, so the student's own documents were provided as text.
 - **Design inputs:** `docs/03_design.md`, the Mermaid diagrams and the SVG wireframes, produced earlier in the same conversation.

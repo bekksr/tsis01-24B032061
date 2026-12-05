@@ -2,7 +2,7 @@
 id: 2
 date: 2026-12-05
 tool: Bolt.new
-model:
+model: Bolt Agent (Standard)
 stage: implementation
 ---
 ## Prompt summary
