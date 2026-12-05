@@ -45,7 +45,7 @@ Not yet performed. Requirement: at least one person other than the student tests
 | D-05 | Links never received `?lang=` when storage was blocked (check used the resolved URL) | code reading | fixed | commit 8e2a043 (`i18n.js`) |
 | D-06 | RU text for Algorithms and Data Structures used the English phrase "Computer Science" | dictionary comparison | fixed | commit 8e2a043 (`translations.js`) |
 | D-07 | KK tagline used a different term ("Деректер жүйелері") from the rest of the site ("ақпараттық жүйелер") | dictionary review | fixed | commit 8e2a043 (`translations.js`) |
-| D-08 | Heading levels skip from h1 to h3; form field focus is border-only; some aria-labels stay English | agentic review | open, see R-06 to R-08 in `05_ai_review.md` | |
+| D-08 | Heading levels skip from h1 to h3; form field focus is border-only; some aria-labels stay English | agentic review | fixed (R-06 to R-08 in `05_ai_review.md`) | commits 9154add, 97896c4, 7a03b98 |
 
 ## HTTPS, input validation, secrets, authentication, failure handling, backup
 
