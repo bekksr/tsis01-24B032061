@@ -1,0 +1,23 @@
+flowchart LR
+    V(["Visitor<br/>(recruiter, developer,<br/>university staff, classmate)"])
+    subgraph SYS ["Bekarys — Personal Portfolio"]
+        UC1(["UC-01 Navigate between pages"])
+        UC2(["UC-02 Switch language KK / RU / EN"])
+        UC3(["UC-03 Read education, subjects,<br/>activities, future plans"])
+        UC4(["UC-04 Review projects<br/>and open public links"])
+        UC5(["UC-05 Fill in contact form"])
+        UC6(["UC-06 Read privacy statement"])
+        UC7(["UC-07 Validate form input"])
+        UC8(["UC-08 Open mailto: handoff"])
+    end
+    MC(["Visitor's email application"])
+
+    V --- UC1
+    V --- UC2
+    V --- UC3
+    V --- UC4
+    V --- UC5
+    V --- UC6
+    UC5 -. "include" .-> UC7
+    UC5 -. "extend (valid input)" .-> UC8
+    UC8 --- MC

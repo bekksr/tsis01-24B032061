@@ -1,0 +1,43 @@
+flowchart TB
+    subgraph PAGES ["Pages (static HTML in src/)"]
+        direction LR
+        P1["index.html"]
+        P2["education.html"]
+        P3["subjects.html"]
+        P4["activities.html"]
+        P5["projects.html"]
+        P6["plans.html"]
+        P7["contact.html"]
+    end
+
+    subgraph SHARED ["Shared UI blocks (repeated markup on every page)"]
+        direction LR
+        HDR["Header: brand BK, nav links"]
+        MENU["Mobile menu button<br/>data-testid=menu"]
+        LS["Language buttons<br/>lang-kk / lang-ru / lang-en"]
+        FTR["Footer: GitHub link, privacy link"]
+    end
+
+    subgraph JS ["JavaScript (src/assets/js/)"]
+        direction LR
+        MAIN["main.js<br/>menu toggle, init"]
+        I18N["i18n.js<br/>language logic"]
+        TR["translations.js<br/>KK / RU / EN dictionary"]
+        FORM["contact.js<br/>validation + mailto"]
+    end
+
+    CSS["styles.css<br/>design tokens, layout,<br/>responsive rules"]
+    IMG["assets/img/<br/>original CSS/SVG only,<br/>no photo"]
+    HOST[("InfinityFree htdocs<br/>HTTPS subdomain")]
+
+    PAGES --> SHARED
+    PAGES --> CSS
+    PAGES --> MAIN
+    MAIN --> I18N
+    I18N --> TR
+    LS --> I18N
+    MENU --> MAIN
+    P7 --> FORM
+    FORM --> I18N
+    PAGES --> IMG
+    PAGES -. "uploaded as is" .-> HOST

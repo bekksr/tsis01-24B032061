@@ -1,0 +1,24 @@
+flowchart TD
+    ROOT["Bekarys — Personal Portfolio<br/>(static site, KK / RU / EN)"]
+    HOME["Home<br/>index.html<br/>data-section: intro"]
+    EDU["Education<br/>education.html<br/>data-section: education"]
+    SUB["Subjects<br/>subjects.html<br/>data-section: subjects"]
+    ACT["Activities & Achievements<br/>activities.html<br/>data-section: activities"]
+    PRJ["Projects<br/>projects.html<br/>data-section: projects"]
+    PLN["Future Plans<br/>plans.html<br/>data-section: plans"]
+    CON["Contact & Privacy<br/>contact.html<br/>data-section: contact + privacy"]
+
+    ROOT --> HOME
+    ROOT --> EDU
+    ROOT --> SUB
+    ROOT --> ACT
+    ROOT --> PRJ
+    ROOT --> PLN
+    ROOT --> CON
+
+    PRJ -. "public repo links" .-> GH(["GitHub (external, HTTPS)"])
+    CON -. "professional link" .-> GH
+    CON -. "mailto: handoff" .-> MAIL(["Visitor's email app"])
+
+    LANG{{"Language selector KK | RU | EN<br/>on every page"}}
+    LANG -. "switches language,<br/>stays on same page" .-> ROOT

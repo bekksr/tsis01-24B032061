@@ -1,0 +1,30 @@
+sequenceDiagram
+    actor V as Visitor
+    participant P as Page (HTML)
+    participant M as main.js
+    participant I as i18n.js
+    participant T as translations.js
+    participant S as localStorage
+
+    V->>P: Opens education.html
+    P->>M: DOMContentLoaded
+    M->>I: initLanguage()
+    I->>I: read ?lang= from URL
+    alt no ?lang
+        I->>S: get saved language (try/catch)
+        S-->>I: kk / ru / en or empty
+    end
+    I->>I: fallback to en if invalid
+    I->>T: get dictionary for language
+    T-->>I: strings (nav, content, form, meta)
+    I->>P: fill [data-i18n] nodes, title, meta description
+    I->>P: set html lang, mark active button (aria-pressed)
+
+    V->>P: Clicks button lang-ru
+    P->>I: setLanguage("ru")
+    I->>T: get ru dictionary
+    T-->>I: strings
+    I->>P: re-render text, title, meta, html lang="ru"
+    I->>S: save "ru" (try/catch)
+    I->>P: update URL ?lang=ru (history.replaceState)
+    Note over V,P: Visitor stays on the same page
